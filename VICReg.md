@@ -25,9 +25,9 @@ The architecture consist of two encoders (may have identical or differing archit
 1. eliminate information by which two represenations differ (probably same inutition to why [SimCLR](https://arxiv.org/pdf/2002.05709.pdf) uses projection heads...)
 2.  "expand the dimension in a non-linear fashion so that decorrelating the embedding variables will reduce the dependencies (not just the correlations) between the variables of the representation vector." (In my opinion this could be elaborated more by the authors)
  
-
-<img width="503" alt="image" src="https://user-images.githubusercontent.com/62936465/186662743-cd179191-16c4-4bf2-8eb0-a37c7a49a76c.png">
-
+<p align="center">
+ <img width="600" alt="image" src="https://user-images.githubusercontent.com/62936465/186668581-9f3eb055-c187-4053-9a34-8a401aa7b0dc.png">
+</p>
  
 
 ## Resources
