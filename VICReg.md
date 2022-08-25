@@ -35,3 +35,4 @@ The architecture is summarised in the image below, together with the description
 ## Resources
 * [VICReg paper](https://arxiv.org/pdf/2105.04906.pdf)
 * [Meta AI implementation](https://github.com/facebookresearch/vicreg)
+* [NYU lecture: 10P – Non-contrastive joint embedding methods (JEMs) for self-supervised learning (SSL)](https://www.youtube.com/watch?v=EBrbaD2zyuo&t) 
