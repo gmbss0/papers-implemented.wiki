@@ -21,7 +21,14 @@ a representation above a given threshold. -> force model to produce different re
 
 Note: Variance and Covariance terms are applied individually to two branches -> can have different architectures and input modality.
 
+The architecture consist of two encoders (may have identical or differing architecture) and two so-called expanders. The expanders are simple MLPs. While the output of the encoders is used for downstream tasks (referred to as representations by the authors), the representations are passed to the expanders to compute so-called embeddings. The losses described above are then applied on the embeddings. According to the authors the expander have following purpose:
+1. eliminate information by which two represenations differ (probably same inutition to why [SimCLR](https://arxiv.org/pdf/2002.05709.pdf) uses projection heads...)
+2.  "expand the dimension in a non-linear fashion so that decorrelating the embedding variables will reduce the dependencies (not just the correlations) between the variables of the representation vector." (In my opinion this could be elaborated more by the authors)
+ 
 
+<img width="503" alt="image" src="https://user-images.githubusercontent.com/62936465/186662743-cd179191-16c4-4bf2-8eb0-a37c7a49a76c.png">
+
+ 
 
 ## Resources
 * [VICReg paper](https://arxiv.org/pdf/2105.04906.pdf)
