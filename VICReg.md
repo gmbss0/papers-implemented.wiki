@@ -23,7 +23,9 @@ Note: Variance and Covariance terms are applied individually to two branches -> 
 
 The architecture consist of two encoders (may have identical or differing architecture) and two so-called expanders. The expanders are simple MLPs. While the output of the encoders is used for downstream tasks (referred to as representations by the authors), the representations are passed to the expanders to compute so-called embeddings. The losses described above are then applied on the embeddings. According to the authors the expander have following purpose:
 1. eliminate information by which two represenations differ (probably same inutition to why [SimCLR](https://arxiv.org/pdf/2002.05709.pdf) uses projection heads...)
-2.  "expand the dimension in a non-linear fashion so that decorrelating the embedding variables will reduce the dependencies (not just the correlations) between the variables of the representation vector." (In my opinion this could be elaborated more by the authors)
+2.  "expand the dimension in a non-linear fashion so that decorrelating the embedding variables will reduce the dependencies (not just the correlations) between the variables of the representation vector." (In my opinion this could be elaborated more by the authors. I know "correlation" as a specific type of the broader concept of "dependence". Would be interesting to know exactly what the intuition of the authors was)
+
+The architecture is summarised in the image below, together with the description written by the authors of the paper. Note that s(Z,Z') is the invariance term.
  
 <p align="center">
  <img width="600" alt="image" src="https://user-images.githubusercontent.com/62936465/186668581-9f3eb055-c187-4053-9a34-8a401aa7b0dc.png">
